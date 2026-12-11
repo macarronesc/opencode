@@ -23,6 +23,8 @@ pub mod cloudflare_run_decisions;
 #[cfg(feature = "experimental")]
 pub mod cloudflare_run_extraction;
 pub mod cohere_chat;
+#[cfg(feature = "openai-responses")]
+pub mod compaction;
 #[cfg(feature = "speech")]
 pub mod deepgram_speech;
 #[cfg(feature = "transcription")]
@@ -31,10 +33,13 @@ pub mod deepgram_transcription;
 pub mod elevenlabs_speech;
 #[cfg(feature = "transcription")]
 pub mod elevenlabs_transcription;
+
 #[cfg(feature = "vercel-ai-gateway")]
 pub(crate) mod gateway;
+
 #[cfg(feature = "google")]
 pub mod gemini;
+
 #[cfg(feature = "decision")]
 pub mod google_decisions;
 #[cfg(feature = "embedding")]
@@ -63,10 +68,14 @@ pub mod openai_decisions;
 #[cfg(feature = "embedding")]
 pub mod openai_embeddings;
 pub(crate) mod openai_freeform;
+#[cfg(feature = "openai-responses")]
+pub mod openai_responses;
+
 #[cfg(feature = "speech")]
 pub mod openai_speech;
 #[cfg(feature = "transcription")]
 pub mod openai_transcription;
+
 pub mod prepare;
 #[cfg(any(
     feature = "alibaba",
